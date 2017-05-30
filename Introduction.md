@@ -15,7 +15,7 @@ Objetivos do protótipo:
 Listar as classes com as subclasses de maneira recursiva (subclasses dentro de subclasses), sobre uma página web.
 
 Limitações atuais:
-Para a visualização dinâmica das classes atualmente estamos usando a tag <Summary> que é implementada nos seguintes navegadores:Chrome(na versão 12.0), Mozila Firefox(na versão 48.0), Safari(na versão 6.0) e Opera(na versão 15.0), ou seja não a suporte ao Internet Explorer e a Edge(que são navegadores conhecidos).
+Para a visualização dinâmica das classes atualmente estamos usando a tag Summary que é implementada nos seguintes navegadores:Chrome(na versão 12.0), Mozila Firefox(na versão 48.0), Safari(na versão 6.0) e Opera(na versão 15.0), ou seja não a suporte ao Internet Explorer e a Edge(que são navegadores conhecidos).
 
 
 Explicação técnica do código do protótipo:
